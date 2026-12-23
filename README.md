@@ -48,4 +48,4 @@ java -cp out Main
 ## Execution Output
 Console output confirms clean execution (`Process finished with exit code 0`):
 
-![Run output](assignment2-vehicle-system/screenshots/Screenshot%202026-12-23%20at%2019.42.35.png)
+![Run output](screenshots/Screenshot%202026-12-23%20at%2019.42.35.png)
